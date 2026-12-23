@@ -1,0 +1,47 @@
+﻿<resources>
+    <string name="app_name">FastikVPN</string>
+
+    <string name="theme_title">Тема</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_system">Системная</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_login">Вход</string>
+    <string name="tab_settings">Настройки</string>
+
+    <string name="stub_home">Главный экран</string>
+    <string name="stub_login">Экран входа</string>
+    <string name="stub_settings">Экран настроек</string>
+
+    <string name="status_disconnected">Отключено</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_connected">Подключено</string>
+
+    <string name="ip_label">Ваш IP:</string>
+    <string name="ping_value">Пинг: %1$d мс</string>
+    <string name="ping_unknown">Пинг: —</string>
+
+    <string name="cd_connect_button">Кнопка подключения VPN</string>
+
+    <string name="ip_loading">Определение…</string>
+    <string name="ip_error">Не удалось определить</string>
+
+    <string name="ping_loading">Пинг: …</string>
+
+    <string name="cd_refresh_ping">Обновить пинг</string>
+
+    <string name="vpn_channel_name">Статус VPN</string>
+    <string name="vpn_notification_title">FastikVPN</string>
+    <string name="vpn_notification_text">VPN-туннель активен</string>
+    <string name="vpn_notification_stop">Отключить</string>
+
+    <string name="error_invalid_link">Неверная или пустая ссылка сервера</string>
+    <string name="error_tunnel">Не удалось создать защищённое соединение. Проверьте разрешение VPN</string>
+    <string name="error_core">Не удалось запустить ядро. Проверьте настройки сервера</string>
+    <string name="error_server_unreachable">Сервер не отвечает. Проверьте интернет или настройки сервера</string>
+    <string name="error_unknown">Не удалось подключиться</string>
+
+    <string name="session_speed">↑ %1$s   ↓ %2$s</string>
+    <string name="session_total">Всего: ↑ %1$s   ↓ %2$s</string>
+</resources>
